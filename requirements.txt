@@ -1,0 +1,5 @@
+relate-db>=1.6
+streamlit>=1.50
+pyvis>=0.3.2
+pandas>=2.0
+anthropic>=0.40

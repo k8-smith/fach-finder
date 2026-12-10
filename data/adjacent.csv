@@ -1,0 +1,19 @@
+fach_a,fach_b,one_way
+Soubrette,Lyric Coloratura,
+Soubrette,Lyric Soprano,
+Lyric Coloratura,Lyric Soprano,
+Lyric Soprano,Spinto Soprano,
+Spinto Soprano,Dramatic Soprano,
+Coloratura Mezzo,Lyric Mezzo,
+Lyric Mezzo,Dramatic Mezzo,
+Leggiero Tenor,Lyric Tenor,
+Lyric Tenor,Spinto Tenor,
+Spinto Tenor,Dramatic Tenor,
+Lyric Baritone,Verdi Baritone,
+Verdi Baritone,Dramatic Baritone,
+Dramatic Baritone,Bass-Baritone,
+Lyric Baritone,Bass-Baritone,
+Basso Cantante,Basso Profondo,
+Basso Cantante,Basso Buffo,
+Countertenor,Lyric Coloratura,yes
+Countertenor,Soubrette,yes
